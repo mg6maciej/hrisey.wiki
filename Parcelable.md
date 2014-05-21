@@ -71,6 +71,7 @@ Currently supported types:
 * `long` and `Long`,
 * `String`,
 * implementing `Parcelable` (or annotated),
+* `Bundle`
 * `IBinder`,
 * `BooleanSparseArray`,
 * generic `List` and subtypes:
