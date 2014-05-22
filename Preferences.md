@@ -5,7 +5,7 @@
 Now you can write
 
 ```Java
-import hrisey.Preferences
+import hrisey.Preferences;
 
 @Preferences
 public final class MyPrefs {
