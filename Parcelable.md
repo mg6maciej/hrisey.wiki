@@ -5,7 +5,7 @@
 Now you can write
 
 ```Java
-import hrisey.Parcelable
+import hrisey.Parcelable;
 
 @Parcelable
 public final class MyClass implements android.os.Parcelable {
