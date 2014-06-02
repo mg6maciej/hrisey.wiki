@@ -1,5 +1,6 @@
 * [`@Parcelable`](https://github.com/mg6maciej/hrisey/wiki/Parcelable)
 * [`@Preferences`](https://github.com/mg6maciej/hrisey/wiki/Preferences)
+* [`@InstanceState`](https://github.com/mg6maciej/hrisey/wiki/InstanceState)
 
 From Lombok (links to official documentation):
 * [`@Getter`](http://projectlombok.org/features/GetterSetter.html),
