@@ -54,7 +54,7 @@ public class MyFragment extends Fragment {
         super.onSaveInstanceState(outState);
         outState.putInt(MY_INT, this.myInt);
         outState.putParcelable(MY_PARCELABLE, this.myParcelable);
-        outState.putInt(MY_STRINGS, this.myStrings);
+        outState.putStringArrayList(MY_STRINGS, this.myStrings);
     }
 
     // ...
