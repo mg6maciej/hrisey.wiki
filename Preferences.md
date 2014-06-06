@@ -77,6 +77,7 @@ All other types are serialized to `String` using Google Gson library. If you dec
 
 1. Make sure to pass immutable objects (e.g. annotated with @Value) to `setXXX` methods of annotated class. In future release objects might be directly cached to avoid repeated deserialization and the same object will be returned from `getXXX` methods.
 2. If you want to have a different (not `0` or `null`) value returned as default, simply assign this value to one of your fields. Before first call to `setXXX` or after a call to `removeXXX`, your field's value will be returned from `getXXX`.
+3. Curious about how generated code looks like? Take a look at files starting with Preferences in [before](https://github.com/mg6maciej/hrisey/tree/develop/test/transform/resource/before) and [after](https://github.com/mg6maciej/hrisey/tree/develop/test/transform/resource/after-delombok).
 
 ### Works well with
 
