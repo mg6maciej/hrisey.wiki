@@ -65,6 +65,10 @@ public class MyFragment extends Fragment {
 
     // TODO
 
+### Hints
+
+1. Curious about how generated code looks like? Take a look at files starting with InstanceState in [before](https://github.com/mg6maciej/hrisey/tree/develop/test/transform/resource/before) and [after](https://github.com/mg6maciej/hrisey/tree/develop/test/transform/resource/after-delombok).
+
 ### Works well with
 
 * fields annotated with @Parcelable
