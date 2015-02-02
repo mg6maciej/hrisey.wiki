@@ -11,5 +11,5 @@ From Lombok (links to official documentation):
 * [`@Data`](http://projectlombok.org/features/Value.html),
 * [`@Builder`](http://projectlombok.org/features/experimental/Builder.html),
 * [`@Wither`](http://projectlombok.org/features/experimental/Wither.html),
-* [`@Delegate`](http://projectlombok.org/features/Delegate.html)
+* [`@Delegate`](http://projectlombok.org/features/experimental/Delegate.html)
 * and many [more](http://projectlombok.org/features/index.html).
