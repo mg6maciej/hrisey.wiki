@@ -7,8 +7,8 @@ From Lombok (links to official documentation):
 * [`@Setter`](http://projectlombok.org/features/GetterSetter.html),
 * [`@ToString`](http://projectlombok.org/features/ToString.html),
 * [`@EqualsAndHashCode`](http://projectlombok.org/features/EqualsAndHashCode.html),
-* [`@Value`](http://projectlombok.org/features/Data.html),
-* [`@Data`](http://projectlombok.org/features/Value.html),
+* [`@Data`](http://projectlombok.org/features/Data.html),
+* [`@Value`](http://projectlombok.org/features/Value.html),
 * [`@Builder`](http://projectlombok.org/features/experimental/Builder.html),
 * [`@Wither`](http://projectlombok.org/features/experimental/Wither.html),
 * [`@Delegate`](http://projectlombok.org/features/experimental/Delegate.html)
